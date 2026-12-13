@@ -8,6 +8,7 @@ services:
     volumes:
       - jenkins-docker-certs:/certs/client
       - jenkins-data:/var/jenkins_home
+      - jenkins-docker-data:/var/lib/docker
     ports:
       - "2376:2376"
     networks:
@@ -40,4 +41,5 @@ networks:
 
 volumes:
   jenkins-docker-certs:
+  jenkins-docker-data:
   jenkins-data:
